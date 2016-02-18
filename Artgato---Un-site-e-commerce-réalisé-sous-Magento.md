@@ -9,6 +9,7 @@ Comment Artgato a su réaliser son passage de Virtuemart à Magento ?
 Ce site qui vend de la [pate a sucre ](http://www.artgato.com/fr/pate-a-sucre-cake-design.html) est un site web crée aux alentours de 2006/7. La société utilisait pour la création et la gestion de son site, servant de réel point de commerce online, le CMS e-commerce Virtuemart avant de passer en 2012/13 à une version de Magento. 
 
 
+![acheter pate a sucre](http://image.noelshack.com/fichiers/2016/07/1455809923-artgato-acheter-pate-a-sucre.png)
 
 ***
 
